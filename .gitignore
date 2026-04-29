@@ -1,0 +1,6 @@
+.DS_Store
+/venv
+venv
+.venv
+.python-version
+__pycache__
